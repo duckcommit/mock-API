@@ -1,0 +1,52 @@
+{
+  "carouselItems": [
+    {
+      "id": "c001",
+      "title": "Market Update",
+      "icon": "📈",
+      "subItems": [
+        "Stocks rallied 2% today on positive earnings.",
+        "Nifty closed 1.5% higher.",
+        "Tech sector outperformed."
+      ]
+    },
+    {
+      "id": "c002",
+      "title": "Portfolio News",
+      "icon": "💼",
+      "subItems": [
+        "Your portfolio s019 gained 5% this week.",
+        "Portfolio s020 remained stable.",
+        "Portfolio s030 gained 3% with strong crypto performance.",
+        "Your overall portfolio value increased by 4%."
+      ]
+    },
+    {
+      "id": "c003",
+      "title": "Reminder",
+      "icon": "⏰",
+      "subItems": [
+        "SIP of ₹5,000 due on 5th Sep."
+      ]
+    },
+    {
+      "id": "c004",
+      "title": "Crypto Alert",
+      "icon": "₿",
+      "subItems": [
+        "Bitcoin surged past $65,000 today.",
+        "Ethereum crossed $4,500.",
+        "Dogecoin remained stable."
+      ]
+    },
+    {
+      "id": "c005",
+      "title": "Gold & Silver Update",
+      "icon": "🥇",
+      "subItems": [
+        "Gold prices increased 3% in last 2 weeks.",
+        "Silver prices increased 2% in last 2 weeks."
+      ]
+    }
+  ]
+}
