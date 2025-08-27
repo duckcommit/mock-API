@@ -1,0 +1,44 @@
+{
+  "s019": [
+    { "month": "Jan", "value": 25000 },
+    { "month": "Feb", "value": 26000 },
+    { "month": "Mar", "value": 27000 },
+    { "month": "Apr", "value": 26500 },
+    { "month": "May", "value": 28000 },
+    { "month": "Jun", "value": 29500 },
+    { "month": "Jul", "value": 31000 },
+    { "month": "Aug", "value": 32000 },
+    { "month": "Sep", "value": 31500 },
+    { "month": "Oct", "value": 33000 },
+    { "month": "Nov", "value": 34500 },
+    { "month": "Dec", "value": 36000 }
+  ],
+  "s020": [
+    { "month": "Jan", "value": 22000 },
+    { "month": "Feb", "value": 23000 },
+    { "month": "Mar", "value": 24000 },
+    { "month": "Apr", "value": 25000 },
+    { "month": "May", "value": 26000 },
+    { "month": "Jun", "value": 27000 },
+    { "month": "Jul", "value": 29000 },
+    { "month": "Aug", "value": 30000 },
+    { "month": "Sep", "value": 31000 },
+    { "month": "Oct", "value": 32500 },
+    { "month": "Nov", "value": 34000 },
+    { "month": "Dec", "value": 35500 }
+  ],
+  "s030": [
+    { "month": "Jan", "value": 28000 },
+    { "month": "Feb", "value": 29000 },
+    { "month": "Mar", "value": 31000 },
+    { "month": "Apr", "value": 30000 },
+    { "month": "May", "value": 32000 },
+    { "month": "Jun", "value": 33000 },
+    { "month": "Jul", "value": 34000 },
+    { "month": "Aug", "value": 35500 },
+    { "month": "Sep", "value": 36000 },
+    { "month": "Oct", "value": 37000 },
+    { "month": "Nov", "value": 39000 },
+    { "month": "Dec", "value": 40500 }
+  ]
+}
